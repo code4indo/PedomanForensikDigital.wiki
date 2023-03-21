@@ -1,4 +1,4 @@
-1. ISO/IEC 27037:2012  
+### 1. ISO/IEC 27037:2012  
 
 autentikasi merupakan salah satu aspek penting yang dibahas dalam standar ISO/IEC 27037:2012. Standar ini menggarisbawahi pentingnya memastikan autentikasi dan integritas bukti digital selama proses penanganan, seperti identifikasi, koleksi, akuisisi, dan preservasi. Hal ini dilakukan untuk memastikan bahwa bukti digital tersebut dapat diterima secara hukum dan dapat diandalkan dalam proses pengadilan atau investigasi.
 
