@@ -10,6 +10,10 @@ Deepfake adalah teknologi yang menggunakan kecerdasan buatan (AI) untuk mencipta
 
 5. Pelanggaran hak cipta dan privasi: Penggunaan deepfake dalam dokumen atau arsip digital dapat melanggar hak cipta dan privasi individu atau organisasi yang terlibat. Ini dapat menyebabkan tuntutan hukum dan kerugian finansial.
 
+6. Ancaman keamanan nasional: Deepfake dapat digunakan oleh pihak-pihak yang bermaksud jahat untuk menciptakan informasi palsu yang dapat mempengaruhi kebijakan publik, diplomasi, atau keamanan nasional.
+
+Untuk menghadapi potensi masalah besar yang ditimbulkan oleh deepfake dalam konteks dokumen atau arsip digital, penting bagi pihak yang terlibat dalam pengelolaan arsip untuk mengembangkan strategi dan teknologi yang efektif dalam mendeteksi dan mengatasi konten deepfake. Ini mencakup peningkatan keamanan data, penggunaan teknologi verifikasi dan autentikasi canggih, serta pendidikan dan kesadaran masyarakat tentang bahaya deepfake.
+
 ### Tabel Potensi Resiko Deep Fake
 
 | Potensi Masalah                | Solusi Efektif                                                                                              |
@@ -20,8 +24,3 @@ Deepfake adalah teknologi yang menggunakan kecerdasan buatan (AI) untuk mencipta
 | Pencemaran reputasi            | Monitoring media sosial dan online untuk mendeteksi deepfake, serta mengambil tindakan hukum jika diperlukan.|
 | Pelanggaran hak cipta dan privasi | Kebijakan dan prosedur yang jelas untuk melindungi hak cipta dan privasi, serta penegakan hukum yang efektif. |
 | Ancaman keamanan nasional      | Kerjasama antar pemerintah, industri, dan masyarakat untuk mengidentifikasi dan menanggapi ancaman deepfake.|
-
-
-6. Ancaman keamanan nasional: Deepfake dapat digunakan oleh pihak-pihak yang bermaksud jahat untuk menciptakan informasi palsu yang dapat mempengaruhi kebijakan publik, diplomasi, atau keamanan nasional.
-
-Untuk menghadapi potensi masalah besar yang ditimbulkan oleh deepfake dalam konteks dokumen atau arsip digital, penting bagi pihak yang terlibat dalam pengelolaan arsip untuk mengembangkan strategi dan teknologi yang efektif dalam mendeteksi dan mengatasi konten deepfake. Ini mencakup peningkatan keamanan data, penggunaan teknologi verifikasi dan autentikasi canggih, serta pendidikan dan kesadaran masyarakat tentang bahaya deepfake.
